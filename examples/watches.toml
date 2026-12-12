@@ -1,0 +1,21 @@
+# Pages driftwatch will poll. Only list pages you are comfortable
+# fetching politely and repeatedly; robots.txt is honoured either way.
+
+[settings]
+user_agent = "driftwatch/0.1 (+https://espone.dev)"
+timeout_seconds = 10.0
+min_interval_per_host_seconds = 2.0
+max_redirects = 5
+max_retries = 2
+retry_base_delay_seconds = 0.5
+retry_max_delay_seconds = 30.0
+max_workers = 4
+max_text_chars = 200000
+
+[[watch]]
+url = "https://example.com/"
+name = "Example domain"
+
+[[watch]]
+url = "https://www.python.org/"
+name = "Python.org"

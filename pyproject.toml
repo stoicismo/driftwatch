@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftwatch"
+version = "0.1.0"
+description = "Watch public web pages for meaningful content changes, politely"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Gabriel" },
+]
+dependencies = [
+    "httpx>=0.27",
+]
+keywords = ["http", "web-monitoring", "change-detection", "scraping", "robots"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
+
+[project.scripts]
+driftwatch = "driftwatch.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/stoicismo/driftwatch"
+
+[tool.setuptools.packages.find]
+where = ["src"]

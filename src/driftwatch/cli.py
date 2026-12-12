@@ -7,7 +7,7 @@ from pathlib import Path
 
 import httpx
 
-from .config import ConfigError, Settings, WatchConfig, load_config
+from .config import ConfigError, Settings, load_config
 from .differ import diff_texts
 from .fetcher import Fetcher
 from .models import Watch
